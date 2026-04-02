@@ -27,7 +27,7 @@ clear
 echo "FreeRDP3 Kuruluyor..."
 apt install flatpak -y
 flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-flatpak install -noninteractive com.freerdp.FreeRDP 
+flatpak install com.freerdp.FreeRDP 
 echo "FreeRDP3 Başarıyla Kuruldu!"
 read -p "Devam etmek için Enter'a basın..."
 clear
