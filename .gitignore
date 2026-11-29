@@ -1,0 +1,18 @@
+# WinBoat indirilen dosyalar
+*.AppImage
+*.deb
+*.rpm
+winboat.AppImage
+winboat.deb
+winboat.rpm
+
+# Geçici dosyalar
+*.tmp
+*.bak
+*~
+
+# IDE / Editör dosyaları
+.vscode/
+.idea/
+*.swp
+*.swo
